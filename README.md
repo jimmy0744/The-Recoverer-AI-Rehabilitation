@@ -1,3 +1,8 @@
+# DEMO VIDEO(Youtube)
+https://youtu.be/1XSnx6lTtWQ
+
+---
+
 # The Recoverer
 
 An AI-assisted home rehabilitation system for elderly rehabilitation using surface EMG (sEMG), embedded systems, and real-time data transmission.
